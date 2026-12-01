@@ -39,22 +39,48 @@ const googleRestaurantSearches = {
 
     "In The Raw Vū":
         "In The Raw Vū, 110 North Elgin Avenue, Tulsa, Oklahoma",
-    
-    "Afrikan Delights": "Afrikan Delights, Mother Road Market, Tulsa, Oklahoma",
-    "AKIRA Sushi & Ramen": "AKIRA Sushi and Ramen, Mother Road Market, Tulsa, Oklahoma",
-    "Big Dipper Creamery": "Big Dipper Creamery, Mother Road Market, Tulsa, Oklahoma",
-    "Chicken & The Wolf": "Chicken and the Wolf, Mother Road Market, Tulsa, Oklahoma",
-    "Doctor Kustom": "Doctor Kustom, 1102 S Lewis Ave, Tulsa, Oklahoma",
-    "Howdy Burger": "Howdy Burger, Mother Road Market, Tulsa, Oklahoma",
-    "Koko’s": "Koko's, Mother Road Market, Tulsa, Oklahoma",
-    "LeRoux’s Kitchen": "LeRoux's Kitchen, Mother Road Market, Tulsa, Oklahoma",
-    "Metropolis": "Metropolis, Mother Road Market, Tulsa, Oklahoma",
-    "Nicky’s Smokehouse": "Nicky's Smokehouse, Mother Road Market, Tulsa, Oklahoma",
-    "SoBahn 82": "SoBahn 82, Mother Road Market, Tulsa, Oklahoma",
-    "Sugar 66": "Sugar 66, Mother Road Market, Tulsa, Oklahoma",
-    "Zasa’s Pizza & Wings": "Zasa's Pizza and Wings, Mother Road Market, Tulsa, Oklahoma"
 
+    "Afrikan Delights":
+        "Afrikan Delights, Mother Road Market, Tulsa, Oklahoma",
+
+    "AKIRA Sushi & Ramen":
+        "AKIRA Sushi and Ramen, Mother Road Market, Tulsa, Oklahoma",
+
+    "Big Dipper Creamery":
+        "Big Dipper Creamery, Mother Road Market, Tulsa, Oklahoma",
+
+    "Chicken & The Wolf":
+        "Chicken and the Wolf, Mother Road Market, Tulsa, Oklahoma",
+
+    "Doctor Kustom":
+        "Doctor Kustom, 1102 S Lewis Ave, Tulsa, Oklahoma",
+
+    "Howdy Burger":
+        "Howdy Burger, Mother Road Market, Tulsa, Oklahoma",
+
+    "Koko’s":
+        "Koko's, Mother Road Market, Tulsa, Oklahoma",
+
+    "LeRoux’s Kitchen":
+        "LeRoux's Kitchen, Mother Road Market, Tulsa, Oklahoma",
+
+    "Metropolis":
+        "Metropolis, Mother Road Market, Tulsa, Oklahoma",
+
+    "Nicky’s Smokehouse":
+        "Nicky's Smokehouse, Mother Road Market, Tulsa, Oklahoma",
+
+    "SoBahn 82":
+        "SoBahn 82, Mother Road Market, Tulsa, Oklahoma",
+
+    "Sugar 66":
+        "Sugar 66, Mother Road Market, Tulsa, Oklahoma",
+
+    "Zasa’s Pizza & Wings":
+        "Zasa's Pizza and Wings, Mother Road Market, Tulsa, Oklahoma"
 };
+
+
 
 restaurantCards.forEach(function (card) {
 
