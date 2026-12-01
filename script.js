@@ -38,7 +38,7 @@ const googleRestaurantSearches = {
         "NEFF Brewing, 321 S Frankfort Ave, Tulsa, Oklahoma",
 
     "In The Raw Vū":
-        "In The Raw Vū, 110 North Elgin Avenue, Tulsa, Oklahoma"
+        "In The Raw Vū, 110 North Elgin Avenue, Tulsa, Oklahoma",
     
     "Afrikan Delights": "Afrikan Delights, Mother Road Market, Tulsa, Oklahoma",
     "AKIRA Sushi & Ramen": "AKIRA Sushi and Ramen, Mother Road Market, Tulsa, Oklahoma",
